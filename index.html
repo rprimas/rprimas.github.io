@@ -212,7 +212,7 @@
         --content-start: calc(var(--gutter) + 1rem);
         --profile-width: clamp(13rem, 29vw, 22rem);
         display: grid;
-        grid-template-columns: minmax(0, 1fr) var(--profile-width) minmax(0, 46rem) minmax(0, 1fr);
+        grid-template-columns: minmax(0, 1fr) var(--profile-width) minmax(0, calc(40rem + 2 * var(--gutter))) minmax(0, 1fr);
       }
 
       .sidebar {
